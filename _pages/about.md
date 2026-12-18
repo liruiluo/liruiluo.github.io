@@ -19,4 +19,10 @@ I am a Ph.D. student in the School of Intelligence at [Peking University (PKU)](
 
 I am currently an intern at [JD.com](https://www.jd.com/)'s Tech Genius Team (TGT, Top Young Technical Talent Program), working on Agentic RL post-training that teaches e-commerce coding agents to maintain and use memory while completing long-horizon tasks.
 
-My research interests lie in building general-purpose coding agents that can complete long-horizon tasks and continually improve by learning from rewards obtained through interaction with long-horizon task environments. More specifically, I am interested in (1) agentic reinforcement learning for long-horizon tasks; (2) developing agents' memory capabilities through RL post-training; (3) agentic RL post-training for recursive self-improvement (RSI) and autoresearch agents; and (4) continual reinforcement learning over unbounded streams of tasks.
+My research centers on **general-purpose coding agents**. I am particularly interested in four areas.
+
+1. **Agentic reinforcement learning** for long-horizon tasks, with fully asynchronous training on multi-node, multi-GPU clusters.
+2. **Agent memory**, especially how RL post-training can teach agents what to remember and when to use it.
+3. **Code2Video**, where agents generate and edit videos by writing and revising code.
+4. **Full-duplex streaming computer-use agents (CUAs)** that process live screen updates as they reason and act.
+{: .research-interests}

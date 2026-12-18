@@ -205,6 +205,14 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+.research-interests {
+  padding-inline-start: 1.5rem;
+
+  li + li {
+    margin-top: 0.35rem;
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;
@@ -656,7 +664,7 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    color: var(--global-text-color-light);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -699,6 +707,13 @@ footer.sticky-bottom {
 
       .title {
         font-weight: bolder;
+        text-wrap: balance;
+        hyphens: none;
+      }
+
+      .periodical,
+      .author {
+        text-wrap: pretty;
       }
 
       .author {
@@ -745,6 +760,18 @@ footer.sticky-bottom {
         }
         a.award.btn {
           border-color: var(--global-highlight-color);
+        }
+
+        @media (max-width: 575.98px) {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.45rem;
+          margin: 0.5rem 0;
+
+          a.btn {
+            margin: 0;
+            padding: 0.5rem 0.65rem;
+          }
         }
       }
 
