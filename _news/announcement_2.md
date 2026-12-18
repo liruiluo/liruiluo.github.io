@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-INSIGHT has been selected as a <span style="color:red; font-weight:bold;">spotlight</span>-designated paper.
+[INSIGHT](https://ins-rl.github.io/) was selected for an ICML 2024 {% include publication_highlight.liquid key="luo2024insight" %}.

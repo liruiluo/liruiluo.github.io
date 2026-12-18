@@ -169,6 +169,7 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
+      {% include publication_highlight.liquid key=entry.key %}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}

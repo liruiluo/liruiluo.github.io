@@ -213,6 +213,16 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.publication-highlight {
+  color: var(--global-highlight-color);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-theme="dark"] .publication-highlight {
+  color: #ffa3a3;
+}
+
 .experience-list {
   list-style: none;
   padding: 0;

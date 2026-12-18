@@ -1,0 +1,4 @@
+{%- assign highlight = site.data.publication_highlights[include.key] -%}
+{%- if highlight -%}
+  <strong class="publication-highlight" title="{{ highlight.detail | escape }}">{{ highlight.label | escape }}</strong>
+{%- endif -%}
