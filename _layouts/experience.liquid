@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <p class="post-description">{{ page.role | escape }} &middot; {{ page.period | escape }}</p>
+  </header>
+  {{ content }}
+  <a href="{{ '/blog/' | relative_url }}">All experiences</a>
+</article>

@@ -49,12 +49,12 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
-    <!-- Latest posts -->
+    <!-- Experiences -->
     {% if site.latest_posts.enabled %}
-      <h2>
+      <h2 id="experiences">
         <a href="{{ '/blog/' | relative_url }}" style="color: inherit">experiences</a>
       </h2>
-      {% include latest_posts.liquid %}
+      {% include experiences.liquid limit=site.latest_posts.limit %}
     {% endif %}
 
     <!-- Selected papers -->

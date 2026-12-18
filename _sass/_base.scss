@@ -213,6 +213,82 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.experience-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+
+  li + li {
+    border-top: 1px dashed var(--global-divider-color);
+  }
+}
+
+.experience-link {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.4rem 0.25rem;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: none;
+
+    .experience-title {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+    }
+  }
+}
+
+.experience-logo {
+  display: block;
+  background: #fff;
+  border-radius: 0.25rem;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 3.5rem;
+    object-fit: contain;
+    padding: 0 0.25rem;
+  }
+}
+
+.experience-info {
+  display: grid;
+  gap: 0.125rem;
+}
+
+.experience-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.experience-period {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  opacity: 0.65;
+}
+
+@media (max-width: 640px) {
+  .experience-link {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.625rem;
+    padding: 1rem 0;
+  }
+
+  .experience-logo {
+    width: 10rem;
+
+    img {
+      height: 3rem;
+    }
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;

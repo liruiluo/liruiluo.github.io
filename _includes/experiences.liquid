@@ -1,0 +1,18 @@
+{% assign experiences = site.posts | where: 'layout', 'experience' %}
+{% assign experience_limit = include.limit | default: experiences.size %}
+<ul class="experience-list">
+  {% for item in experiences limit: experience_limit %}
+    <li>
+      <a class="experience-link" href="{{ item.url | relative_url }}">
+        <span class="experience-logo">
+          <img src="{{ item.logo | relative_url }}" alt="" loading="lazy" decoding="async">
+        </span>
+        <span class="experience-info">
+          <span class="experience-title">{{ item.title | escape }}</span>
+          <span>{{ item.role | escape }} &middot; {{ item.description | escape }}</span>
+          <span class="experience-period">{{ item.period | escape }}</span>
+        </span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
